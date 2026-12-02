@@ -110,7 +110,7 @@ QuestCommon,1,ScriptSequencer_Wait,Esperando a otros jugadores.
 QuestCommon,1,BeginnerBlockWrongRegion,No puedes iniciar misiones en otras regiones desde el bloque para principiantes.
 QuestCommon,1,SkipCountDown,La misión comenzará inmediatamente una vez que todos los miembros se hayan unido.
 QuestCommon,1,QuestPointMagnifiUpFromTime,/delay2 ¡El multiplicador de puntos ganados aumenta $(0)% con el tiempo de exploración transcurrido <br>! (multiplicador actual: $(1)%)
-QuestCommon,1,QuestPointBoost_nameless,/delay2 Earned Point Multiplier increases $(0)%!<br>(current multiplier: $(1)%)
+QuestCommon,1,QuestPointBoost_nameless,/delay2 ¡El multiplicador de puntos ganados aumenta el $(0)%!<br>(multiplicador actual: $(1)%)
 QuestCommon,1,PartyClearRanking,Rango de tu grupo: $(0)
 QuestCommon,1,3452_25,¡Conseguiste 30.000 puntos! (Progreso actual: 25%)
 QuestCommon,1,3452_50,¡Conseguiste 60.000 puntos! (Progreso actual: 50%)
@@ -1968,11 +1968,11 @@ GroomBuff,0,Groom_Persistent_VulnerabilityDebuff,被ダメージ上昇
 GroomBuff,0,Groom_Persistent_BadCondDebuff,状態異常耐性低下
 NeonCityText,1,NeonCity_RewardZone_timer,Salir de la habitación en $(0) segundo(s)
 NeonCityText,0,NeonCity_RewardZone_timer,あと$(0)秒でルームから退出します
-GloopCommon,1,Gloop_Progress,Current Progress: Phase $(0) Area $(1)
-GloopCommon,1,Gloop_NewRecord_Toast,New highest clear record!
-GloopCommon,1,Gloop_AreaEnemyBuff1,Enemy $(0) Up
-GloopCommon,1,Gloop_AreaEnemyBuff2,Enemy $(0) / $(1) Up
-GloopCommon,1,Gloop_ClearTimePointInfo,Sector Clear Time Bonus: $(0) points earned!
+GloopCommon,1,Gloop_Progress,Progreso actual: Fase $(0) Área $(1)
+GloopCommon,1,Gloop_NewRecord_Toast,¡Nuevo récord de piso alcanzado!
+GloopCommon,1,Gloop_AreaEnemyBuff1,Enemigo $(0) aumento
+GloopCommon,1,Gloop_AreaEnemyBuff2,Enemigo $(0) / $(1) aumento
+GloopCommon,1,Gloop_ClearTimePointInfo,Bonificación de tiempo de sector: $(0) puntos!
 GloopCommon,0,Gloop_Progress,到達階層：第$(0)フェーズ 第$(1)エリア
 GloopCommon,0,Gloop_NewRecord_Toast,最高踏破記録を更新しました！
 GloopCommon,0,GloopEnemyConditions,このエリアでは{args}しています！
