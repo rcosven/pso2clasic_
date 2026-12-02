@@ -1,4 +1,136 @@
 ﻿section,group,id,text
+common,1,ProgressCount,$(0)/$(1)
+common,1,ProgressCountNoDenominator,$(0)
+common,1,ProgressValue,×$(0)
+common,1,TrialSuccessMsg,Prueba $(0) ¡Éxito!
+common,1,TrialFailureMsg,¡La prueba $(0) falló!
+common,1,TrialCancelMsg,Retirado de $(0).
+common,1,TrialFinishMsg,prueba<br>“$(0)” terminado
+common,1,RewardTextClear,$(0) Borrar
+common,1,RewardTextRew,premio
+common,1,RewardTextRew_ProgressiveGreen,<pict box_green>Additional Reward
+common,1,RewardTextRew_ProgressiveYellow,<pict box_yellow>Additional Reward
+common,1,RewardTextRew_ProgressiveRed,<pict box_red>Additional Reward
+common,1,RewardTextMeseta,<pict reb_meseta> $(0)
+common,1,RewardTextSeasonPoint,<pict event_point> $(0)
+common,1,RewardTextGP,<pict myspace_point> $(0)GP
+common,1,RewardTextItemNameNum,$(0)x$(1)
+common,1,RewardTextItemName,$(0)
+common,1,ProgBodyEnemyName,$(0)
+common,1,ProgDefenceWave,ola
+common,1,ProgNumPlayerDied,incapacitado
+common,1,ProgNumSubCondition,Misión secundaria
+common,1,ProgSideTrialTitle,Misión adicional
+common,1,ProgSideTrialAbstract,$(0)
+common,1,ProgSub_DontDie,Claro sin estar incapacitado
+common,1,ProgSub_NumPlayerDied,Completa sin ser incapasitado $(0) veces 
+common,1,ProgSub_NumPlayerDamage,Evita recibir daño $(0) veces
+common,1,ProgSub_NoPlayerDamage,Completa sin recibir daño
+common,1,ProgSub_NumEnemyRegionBreak,Destruye $(0) o más piezas
+common,1,ProgSub_TimeLimitSecond,Completa con $(0) segundos o más restantes
+common,1,ProgSub_HpPercent___Defence,Truck SP  $(0) o más restantes
+common,1,ProgSub_NumCreate___Generator,Evita que los enemigos se teletransporten $(0) veces+
+common,1,ProgSub_NumCreate___ElapsedTimeLimitSecond,Clear within $(0) sec
+common,1,ProgSub_NumCreate___NumSuccessfullyDodgeXCounts,Clear with more than $(0) dodges
+common,1,ProgSub_NumCreate___NumCollectXCoins,Obtain $(0) Point Cubes
+common,1,ProgSub_NumCreate___NumEnemiesLessThanX,Clear defeating less than $(0) enemies
+common,1,Prog_BossWeakCon_TrialPoint,<yellow> Derrota a los enemigos<c>para activar las Pruebas.
+common,1,Prog_BossWeakCon_PlayTrial,<yellow> Derrota a los enemigos<c>para activar las Pruebas.
+common,1,Prog_BossWeakCon_Next,Hasta la activación de prueba
+common,1,FLineMsg_TimeOver,Prueba fallida<br>Límite de tiempo excedido
+common,1,FLineMsg_DefenceTarget_Dead,Prueba fallida<br>¡El objetivo de defensa sufrió graves daños!
+common,1,FLineMsg_NumPlayerDied,¡Se superó el límite de incapacitación!
+common,1,MJournal_HostName,Jugador anfitrión
+common,1,MJournal_PlayerNum,Número de participantes
+common,1,MJournal_RemainDecide,La carrera comienza en
+common,1,MSelectTitle,Seleccionar campo de carrera
+common,1,MButtonGuide_HostMenu,Mantenga presionado para cambiar el estado del emparejamiento
+common,1,MButtonGuide_HostMenuTail,Carrera de campo seleccionada: $(0)
+common,1,MButtonGuide_HostTitle,$(0)
+common,1,MButtonGuide_HostMessage,¿Comenzar inmediatamente $(0)?
+common,1,MButtonGuide_HostYes,comenzar inmediatamente
+common,1,MButtonGuide_HostNo,dejar de emparejar
+common,1,MButtonGuide_MemberMenu,Mantenga presionado para cambiar el estado del emparejamiento
+common,1,MButtonGuide_MemberMenuTail,Carrera de campo aceptada: $(0)
+common,1,MButtonGuide_MemberTitle,$(0)
+common,1,MButtonGuide_MemberMessage,¿Cancelar unirse a la carrera de campo?
+common,1,MButtonGuide_MemberYes,Sí
+common,1,MButtonGuide_MemberNo,No
+common,1,MStartNotice_HostPlayer,Has iniciado el emparejamiento de Field Race.
+common,1,MStartNotice_MemberPlayer,Te has unido al emparejamiento de $(0).
+common,1,MCancelReason_EnterNew_ButExist,No puedes hacer esto porque otro jugador ha iniciado el emparejamiento.
+common,1,MCancelReason_EnterExist_ButNotFound,El emparejamiento ha terminado.
+common,1,MCancelReason_HostChanged,El jugador anfitrión ha cancelado el emparejamiento.
+common,1,MCancelReason_MemberExit,Te queda $(0).
+common,1,MCancelReason_Exclusion,Actualmente estás participando en otra carrera de campo.
+common,1,MNotice_HostChanged,$(0) se convirtió en el jugador anfitrión.
+common,1,MNotice_RecruitToast,El emparejamiento de Field Race ha comenzado en una terminal cercana.
+common,1,MCourse_SAerio,Dash de Aelio del Sur (Etapa 1)
+common,1,MCourse_WAerio,Oeste Aelio Dash (Etapa 1)
+common,1,MCourse_WRitem,West Retem Dash (Etapa 1)
+common,1,MCourse_CKuvaris,Dash de Kvaris Central (Etapa 1)
+common,1,MCourse_SKuvaris,Dash de Kvaris del Sur (Etapa 1)
+common,1,MCourse_SKuvaris_LimitedTime,Dash de Kvaris del Sur (primavera '24)
+common,1,MCourse_CAerio,Tablero Central Aelio (Etapa 1)
+common,1,MCourse_CRitem,Junta Central Retem (Etapa 1)
+common,1,MCourse_WKuvaris,West Kvaris Dash (Etapa 1)
+common,1,MCourse_SRitem,Carrera de Retem Sur (Etapa 1)
+common,1,MCourse_NAerio,Tablero de Aelio Norte (Etapa 1)
+common,1,MCourse_NRitem,Junta Retem Norte (Etapa 1)
+common,1,MRetryMenu_Guide,Mantenga presionado para salir
+common,1,MRetryMenu_Guide_AfterPlaying,Mantén presionado para regresar a la consola de carreras.
+common,1,MRetryMenu_GuideRemain,Tiempo restante: $(0):$(1).$(2)
+common,1,MRetryMenu_Title,Salir de la carrera de campo
+common,1,MRetryMenu_Message,"¿Te gustaría abandonar la Field Race?<br><br> Si sales a mitad del camino,<yellow>solo tú<c>regresarás a la consola de carreras."
+common,1,MRetryMenu_Title_AfterPlaying,Regresar a la consola de carreras
+common,1,MRetryMenu_Message_AfterPlaying,¿Volver a la consola de carreras de $(0)?
+common,1,MRetryMenu_Yes,Sí
+common,1,MRetryMenu_No,No
+common,1,MCourse_StiaB,Tablero de plantas Dreisen (Etapa 1)
+common,1,MCourse_StiaA,Stia Afueras Dash (Etapa 1)
+common,1,MCourse_HLake,Tabla del lago Halphia (Etapa 1)
+common,1,MCourse_StiaC,Tablero Mediola Área Exterior 2 (Etapa 1)
+common,1,ExRewardToast_050,/atime5 HP enemigo: 50% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_100,/atime5 HP enemigo: 100% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_090,/atime5 HP enemigo: 90% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_080,/atime5 HP enemigo: 80% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_070,/atime5 HP enemigo: 70% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_060,/atime5 HP enemigo: 60% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_040,/atime5 HP enemigo: 40% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_030,/atime5 HP enemigo: 30% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_020,/atime5 HP enemigo: 20 % restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_010,/atime5 HP enemigo: 10% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_000,¡Enemigos derrotados!<br><yellow> Recompensa mejorada <c>
+common,1,Toast_AddTimeLimitSummary,Enemigo objetivo derrotado. Tiempo adicional:<yellow>$(0) segundos<c>.
+common,1,ExRewardToast_075,/atime5 HP enemigo: 75% restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardToast_025,/atime5 HP enemigo: 25 % restante<br><yellow> Recompensa mejorada <c>
+common,1,ExRewardTitle,Mejora de recompensa basada en el daño infligido
+common,1,ExRewardTitle_Point,Actualización de recompensa basada en el no. coleccionado
+common,1,ExRewardTitle_Bounty,Mejora de recompensa según los objetivos completados
+common,1,TrialSuccessByTimeOver,¡El enemigo se retiró!
+common,1,TrialSuccessByannihilation,¡Erradicación enemiga completa!
+common,1,TrialSuccessSideMissionSuccess,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)<br>Bonificación por completar misión secundaria: $(2)
+common,1,TrialSuccessSideMissionFailure,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)
+common,1,TrialRemainXsec,$(1) segundos hasta el final de la prueba “$(0)”
+common,1,TrialSuccessSideMissionSuccess2,M.A.R.S. Batería $(0)% recuperada
+common,1,TrialSideTrialBegin,Inicio de misión extra<br>$(0)¡Ataca al objetivo <yellow>con prioridad<c>!<br>¡Superar la misión extra te otorgará <yellow>puntos de bonificación al completar la prueba<c>!<br>
+common,1,TrialSuccessMsgGroom,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)<br>Bonificación por completar misión secundaria: $(2)<br>$(4) Bonificación por misión adicional: $(3)
+common,1,TrialFailurePointGet,Prueba $(0) Fallida<br>Puntos obtenidos: $(1)
+common,1,TrialSideTrialSuccess,$(0)Éxito de misión adicional<br>¡Obtuve bonificación por éxito de prueba!
+common,1,SLM_QuestPoint,<br>Puntos ganados: $(0)
+common,1,SLM_SubConditionSuccess,<br> Bonificación por completar misión secundaria: $(0)
+common,1,SLM_SideTrialSuccess,<br> $(0) Bono de misión adicional: $(1)
+common,1,SLM_SideTrialFailure,<br> Bonificación de misión adicional: 0
+common,1,TrialSuccessMsg_QuestPoint,Prueba $(0) ¡Éxito!$(1)$(2)$(3)
+common,1,SideTrialNotify,<yellow> *¡Prioriza el éxito de la misión adicional para<br>obtener puntos de bonificación tras el éxito de la prueba! <c>
+common,1,SideTrialNotify_White,<yellow> *¡Prioriza el éxito de misiones adicionales para ganar una mejora de habilidad! <c>
+common,1,TrialSideTrialBegin_White,Comenzando misión adicional <br>$(0)¡Apunta al objetivo <yellow>con prioridad<c>! ¡El éxito en la misión<br>adicional <yellow>te recompensará con una mejora de habilidad cuando la prueba sea exitosa!<c>
+common,1,TrialNotify_BuffGet,<yellow> *¡Supera la prueba para ganar una mejora de habilidad! <c>
+common,1,TrialNotify_PSEBurstSuddenly,<yellow> *¡Completa la prueba para provocar una explosión de PSE! <c>
+common,1,TrialPollution_Monolith,hasta que sea purgado
+common,1,Bounty_TaskName,$(0)
+common,1,Bounty_ClearNum,Metas completadas
+common,1,TrialNotify_NeonGRappy,<yellow> * ¡Derrota a un gran Rappy para aumentar tu multiplicador de puntos de exploración!  <c>
 common,0,ProgressCount,$(0)/$(1)
 common,0,ProgressCountNoDenominator,$(0)
 common,0,ProgressValue,×$(0)
@@ -9,6 +141,9 @@ common,0,TrialFinishMsg,トライアル<br>“$(0)”終了
 common,0,TrialSuccessQuestBuff_GrowUp,＊報酬：$(0)
 common,0,RewardTextClear,"トライアル<br>""$(0)""成功"
 common,0,RewardTextRew,報酬
+common,0,RewardTextRew_ProgressiveGreen,<pict box_green>追加報酬
+common,0,RewardTextRew_ProgressiveYellow,<pict box_yellow>追加報酬
+common,0,RewardTextRew_ProgressiveRed,<pict box_red>追加報酬
 common,0,RewardTextMeseta,<pict reb_meseta>$(0)
 common,0,RewardTextSeasonPoint,<pict event_point>$(0)
 common,0,RewardTextGP,<pict myspace_point>$(0)GP
@@ -30,6 +165,10 @@ common,0,ProgSub_NumEnemyRegionBreak,部位破壊回数$(0)回以上でクリア
 common,0,ProgSub_TimeLimitSecond,トライアル残り時間$(0)秒以上でクリア
 common,0,ProgSub_HpPercent___Defence,輸送トラック耐久値$(0)％以上でクリア
 common,0,ProgSub_NumCreate___Generator,エネミー転送$(0)体未満でクリア
+common,0,ProgSub_NumCreate___ElapsedTimeLimitSecond,$(0)秒以内にクリア
+common,0,ProgSub_NumCreate___NumSuccessfullyDodgeXCounts,回避$(0)回以上でクリア
+common,0,ProgSub_NumCreate___NumCollectXCoins,ポイントキューブ$(0)個獲得
+common,0,ProgSub_NumCreate___NumEnemiesLessThanX,エネミー討伐数$(0)体未満でクリア
 common,0,Prog_BossWeakCon_TrialPoint,<yellow>任意のエネミー<c>を撃破しトライアルを発生させる
 common,0,Prog_BossWeakCon_PlayTrial,<yellow>任意のエネミー<c>を撃破しトライアルを発生させる
 common,0,Prog_BossWeakCon_Next,トライアル発生まで
@@ -130,138 +269,7 @@ common,0,TrialPollution_Monolith,浄化完了まで
 common,0,Bounty_TaskName,$(0)
 common,0,Bounty_ClearNum,目標達成数
 common,0,TrialNotify_NeonGRappy,<yellow>※グレト・ラッピー討伐で<br>探索ポイント倍率がアップ！<c>
-common,1,ProgressCount,$(0)/$(1)
-common,1,ProgressCountNoDenominator,$(0)
-common,1,ProgressValue,×$(0)
-common,1,TrialSuccessMsg,Prueba $(0) ¡Éxito!
-common,1,TrialFailureMsg,¡La prueba $(0) falló!
-common,1,TrialCancelMsg,Retirado de $(0).
-common,1,TrialFinishMsg,prueba<br>“$(0)” terminado
-common,1,RewardTextClear,$(0) Borrar
-common,1,RewardTextRew,premio
-common,1,RewardTextMeseta,<pict reb_meseta> $(0)
-common,1,RewardTextSeasonPoint,<pict event_point> $(0)
-common,1,RewardTextGP,<pict myspace_point> $(0)GP
-common,1,RewardTextItemNameNum,$(0)x$(1)
-common,1,RewardTextItemName,$(0)
-common,1,ProgBodyEnemyName,$(0)
-common,1,ProgDefenceWave,ola
-common,1,ProgNumPlayerDied,incapacitado
-common,1,ProgNumSubCondition,Misión secundaria
-common,1,ProgSideTrialTitle,Misión adicional
-common,1,ProgSideTrialAbstract,$(0)
-common,1,ProgSub_DontDie,Claro sin estar incapacitado
-common,1,ProgSub_NumPlayerDied,Completa sin ser incapasitado $(0) veces 
-common,1,ProgSub_NumPlayerDamage,Evita recibir daño $(0) veces
-common,1,ProgSub_NoPlayerDamage,Completa sin recibir daño
-common,1,ProgSub_NumEnemyRegionBreak,Destruye $(0) o más piezas
-common,1,ProgSub_TimeLimitSecond,Completa con $(0) segundos o más restantes
-common,1,ProgSub_HpPercent___Defence,Truck SP  $(0) o más restantes
-common,1,ProgSub_NumCreate___Generator,Evita que los enemigos se teletransporten $(0) veces+
-common,1,Prog_BossWeakCon_TrialPoint,<yellow> Derrota a los enemigos<c>para activar las Pruebas.
-common,1,Prog_BossWeakCon_PlayTrial,<yellow> Derrota a los enemigos<c>para activar las Pruebas.
-common,1,Prog_BossWeakCon_Next,Hasta la activación de prueba
-common,1,FLineMsg_TimeOver,Prueba fallida<br>Límite de tiempo excedido
-common,1,FLineMsg_DefenceTarget_Dead,Prueba fallida<br>¡El objetivo de defensa sufrió graves daños!
-common,1,FLineMsg_NumPlayerDied,¡Se superó el límite de incapacitación!
-common,1,MJournal_HostName,Jugador anfitrión
-common,1,MJournal_PlayerNum,Número de participantes
-common,1,MJournal_RemainDecide,La carrera comienza en
-common,1,MSelectTitle,Seleccionar campo de carrera
-common,1,MButtonGuide_HostMenu,Mantenga presionado para cambiar el estado del emparejamiento
-common,1,MButtonGuide_HostMenuTail,Carrera de campo seleccionada: $(0)
-common,1,MButtonGuide_HostTitle,$(0)
-common,1,MButtonGuide_HostMessage,¿Comenzar inmediatamente $(0)?
-common,1,MButtonGuide_HostYes,comenzar inmediatamente
-common,1,MButtonGuide_HostNo,dejar de emparejar
-common,1,MButtonGuide_MemberMenu,Mantenga presionado para cambiar el estado del emparejamiento
-common,1,MButtonGuide_MemberMenuTail,Carrera de campo aceptada: $(0)
-common,1,MButtonGuide_MemberTitle,$(0)
-common,1,MButtonGuide_MemberMessage,¿Cancelar unirse a la carrera de campo?
-common,1,MButtonGuide_MemberYes,Sí
-common,1,MButtonGuide_MemberNo,No
-common,1,MStartNotice_HostPlayer,Has iniciado el emparejamiento de Field Race.
-common,1,MStartNotice_MemberPlayer,Te has unido al emparejamiento de $(0).
-common,1,MCancelReason_EnterNew_ButExist,No puedes hacer esto porque otro jugador ha iniciado el emparejamiento.
-common,1,MCancelReason_EnterExist_ButNotFound,El emparejamiento ha terminado.
-common,1,MCancelReason_HostChanged,El jugador anfitrión ha cancelado el emparejamiento.
-common,1,MCancelReason_MemberExit,Te queda $(0).
-common,1,MCancelReason_Exclusion,Actualmente estás participando en otra carrera de campo.
-common,1,MNotice_HostChanged,$(0) se convirtió en el jugador anfitrión.
-common,1,MNotice_RecruitToast,El emparejamiento de Field Race ha comenzado en una terminal cercana.
-common,1,MCourse_SAerio,Dash de Aelio del Sur (Etapa 1)
-common,1,MCourse_WAerio,Oeste Aelio Dash (Etapa 1)
-common,1,MCourse_WRitem,West Retem Dash (Etapa 1)
-common,1,MCourse_CKuvaris,Dash de Kvaris Central (Etapa 1)
-common,1,MCourse_SKuvaris,Dash de Kvaris del Sur (Etapa 1)
-common,1,MCourse_SKuvaris_LimitedTime,Dash de Kvaris del Sur (primavera '24)
-common,1,MCourse_CAerio,Tablero Central Aelio (Etapa 1)
-common,1,MCourse_CRitem,Junta Central Retem (Etapa 1)
-common,1,MCourse_WKuvaris,West Kvaris Dash (Etapa 1)
-common,1,MCourse_SRitem,Carrera de Retem Sur (Etapa 1)
-common,1,MCourse_NAerio,Tablero de Aelio Norte (Etapa 1)
-common,1,MCourse_NRitem,Junta Retem Norte (Etapa 1)
-common,1,MRetryMenu_Guide,Mantenga presionado para salir
-common,1,MRetryMenu_Guide_AfterPlaying,Mantén presionado para regresar a la consola de carreras.
-common,1,MRetryMenu_GuideRemain,Tiempo restante: $(0):$(1).$(2)
-common,1,MRetryMenu_Title,Salir de la carrera de campo
-common,1,MRetryMenu_Message,"¿Te gustaría abandonar la Field Race?<br><br> Si sales a mitad del camino,<yellow>solo tú<c>regresarás a la consola de carreras."
-common,1,MRetryMenu_Title_AfterPlaying,Regresar a la consola de carreras
-common,1,MRetryMenu_Message_AfterPlaying,¿Volver a la consola de carreras de $(0)?
-common,1,MRetryMenu_Yes,Sí
-common,1,MRetryMenu_No,No
-common,1,MCourse_StiaB,Tablero de plantas Dreisen (Etapa 1)
-common,1,MCourse_StiaA,Stia Afueras Dash (Etapa 1)
-common,1,MCourse_HLake,Tabla del lago Halphia (Etapa 1)
-common,1,MCourse_StiaC,Tablero Mediola Área Exterior 2 (Etapa 1)
-common,1,ExRewardToast_050,/atime5 HP enemigo: 50% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_100,/atime5 HP enemigo: 100% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_090,/atime5 HP enemigo: 90% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_080,/atime5 HP enemigo: 80% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_070,/atime5 HP enemigo: 70% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_060,/atime5 HP enemigo: 60% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_040,/atime5 HP enemigo: 40% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_030,/atime5 HP enemigo: 30% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_020,/atime5 HP enemigo: 20 % restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_010,/atime5 HP enemigo: 10% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_000,¡Enemigos derrotados!<br><yellow> Recompensa mejorada <c>
-common,1,Toast_AddTimeLimitSummary,Enemigo objetivo derrotado. Tiempo adicional:<yellow>$(0) segundos<c>.
-common,1,ExRewardToast_075,/atime5 HP enemigo: 75% restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardToast_025,/atime5 HP enemigo: 25 % restante<br><yellow> Recompensa mejorada <c>
-common,1,ExRewardTitle,Mejora de recompensa basada en el daño infligido
-common,1,ExRewardTitle_Point,Actualización de recompensa basada en el no. coleccionado
-common,1,ExRewardTitle_Bounty,Mejora de recompensa según los objetivos completados
-common,1,TrialSuccessByTimeOver,¡El enemigo se retiró!
-common,1,TrialSuccessByannihilation,¡Erradicación enemiga completa!
-common,1,TrialSuccessSideMissionSuccess,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)<br>Bonificación por completar misión secundaria: $(2)
-common,1,TrialSuccessSideMissionFailure,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)
-common,1,TrialRemainXsec,$(1) segundos hasta el final de la prueba “$(0)”
-common,1,TrialSuccessSideMissionSuccess2,M.A.R.S. Batería $(0)% recuperada
-common,1,TrialSideTrialBegin,Inicio de misión extra<br>$(0)¡Ataca al objetivo <yellow>con prioridad<c>!<br>¡Superar la misión extra te otorgará <yellow>puntos de bonificación al completar la prueba<c>!<br>
-common,1,TrialSuccessMsgGroom,Prueba $(0) Éxito<br>Puntos obtenidos: $(1)<br>Bonificación por completar misión secundaria: $(2)<br>$(4) Bonificación por misión adicional: $(3)
-common,1,TrialFailurePointGet,Prueba $(0) Fallida<br>Puntos obtenidos: $(1)
-common,1,TrialSideTrialSuccess,$(0)Éxito de misión adicional<br>¡Obtuve bonificación por éxito de prueba!
-common,1,SLM_QuestPoint,<br>Puntos ganados: $(0)
-common,1,SLM_SubConditionSuccess,<br> Bonificación por completar misión secundaria: $(0)
-common,1,SLM_SideTrialSuccess,<br> $(0) Bono de misión adicional: $(1)
-common,1,SLM_SideTrialFailure,<br> Bonificación de misión adicional: 0
-common,1,TrialSuccessMsg_QuestPoint,Prueba $(0) ¡Éxito!$(1)$(2)$(3)
-common,1,SideTrialNotify,<yellow> *¡Prioriza el éxito de la misión adicional para<br>obtener puntos de bonificación tras el éxito de la prueba! <c>
-common,1,SideTrialNotify_White,<yellow> *¡Prioriza el éxito de misiones adicionales para ganar una mejora de habilidad! <c>
-common,1,TrialSideTrialBegin_White,Comenzando misión adicional <br>$(0)¡Apunta al objetivo <yellow>con prioridad<c>! ¡El éxito en la misión<br>adicional <yellow>te recompensará con una mejora de habilidad cuando la prueba sea exitosa!<c>
-common,1,TrialNotify_BuffGet,<yellow> *¡Supera la prueba para ganar una mejora de habilidad! <c>
-common,1,TrialNotify_PSEBurstSuddenly,<yellow> *¡Completa la prueba para provocar una explosión de PSE! <c>
-common,1,TrialPollution_Monolith,hasta que sea purgado
-common,1,Bounty_TaskName,$(0)
-common,1,Bounty_ClearNum,Metas completadas
-common,1,TrialNotify_NeonGRappy,<yellow> * ¡Derrota a un gran Rappy para aumentar tu multiplicador de puntos de exploración!  <c>
-type103,0,NpcComOnSideTrialBegin,/voice11_voice_navi002_trial_0001_028 新たな脅威の乱入を確認。<br>優先して対処してください。
-type103,0,NpcComOnSideTrialSuccess,/voice11_voice_navi002_trial_0001_044 乱入した脅威の対処完了。<br>残りの対応もお願いします。
 type103,1,NpcComOnSideTrialBegin,"/voice11_voice_navi002_trial_0001_028 Se ha detectado una nueva amenaza.<br>Por favor, participe de inmediato."
 type103,1,NpcComOnSideTrialSuccess,/voice11_voice_navi002_trial_0001_044 La amenaza ha sido eliminada.<br>Ahora termina el resto.
-common,0,RewardTextRew_ProgressiveGreen,<pict box_green>追加報酬
-common,0,RewardTextRew_ProgressiveYellow,<pict box_yellow>追加報酬
-common,0,RewardTextRew_ProgressiveRed,<pict box_red>追加報酬
-common,1,RewardTextRew_ProgressiveGreen,<pict box_green>Additional Reward
-common,1,RewardTextRew_ProgressiveYellow,<pict box_yellow>Additional Reward
-common,1,RewardTextRew_ProgressiveRed,<pict box_red>Additional Reward
+type103,0,NpcComOnSideTrialBegin,/voice11_voice_navi002_trial_0001_028 新たな脅威の乱入を確認。<br>優先して対処してください。
+type103,0,NpcComOnSideTrialSuccess,/voice11_voice_navi002_trial_0001_044 乱入した脅威の対処完了。<br>残りの対応もお願いします。

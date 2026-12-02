@@ -2,9 +2,13 @@
 common,1,TrialName,Thunderstorm Enemy Suppression
 common,1,TrialBeginMsg,"Defeat the enemy under Special Phenomena!<br>When trial successful:  ""$(0)"" obtained"
 common,1,TrialAbstract,Defeat $(0)<br>Get Ability Buff:<br>$(1)
+common,1,TrialBeginMsg_NoBuff,"Defeat the enemy under Special Phenomena!<br>When trial successful:  ""$(0)"" obtained"
+common,1,TrialAbstract_NoBuff,Defeat $(0)
 common,0,TrialName,強雷域エネミー討伐
 common,0,TrialBeginMsg,特異現象下でエネミーを撃破せよ！<br>トライアル成功時：“$(0)”獲得
 common,0,TrialAbstract,$(0)を倒す<br>獲得能力強化：<br>$(1)
+common,0,TrialBeginMsg_NoBuff,特異現象下でエネミーを撃破せよ！
+common,0,TrialAbstract_NoBuff,$(0)を倒す
 type103,1,NpcComOnBegin,"Powerful enemy confirmed.<br>A thunderstorm is underway, as well. Be careful out there."
 type103,1,NpcComOnSuccess,Enemy annhilation confirmed!
 type103,1,NpcComOnFailure,Enemy reading has disappeared...

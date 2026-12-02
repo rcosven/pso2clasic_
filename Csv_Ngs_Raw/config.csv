@@ -2089,6 +2089,20 @@ ConfigContents,1,Config_Reb_189_Name,Display Critical Rate with DPS
 ConfigContents,1,Config_Reb_189_Hint,Select whether to display the Critical Rate when Display Damage Per Second (DPS) is set to Display.
 ConfigContents,1,Config_Reb_189_Select_0,Hide
 ConfigContents,1,Config_Reb_189_Select_1,Display
+ConfigContents,1,Config_Reb_190_Name,Rarity Settings for Item Drop Animations: Weapons
+ConfigContents,1,Config_Reb_190_Hint,Select the rarity that rare weapon item drop animations will be displayed from.
+ConfigContents,1,Config_Reb_190_Select_0,Highest rarity only (★$(0))
+ConfigContents,1,Config_Reb_190_Select_1,Top 2 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_190_Select_2,Top 3 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_190_Select_3,Top 4 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_190_Select_99,Hide
+ConfigContents,1,Config_Reb_191_Name,Rarity Settings for Item Drop Animations: Armor
+ConfigContents,1,Config_Reb_191_Hint,Select the rarity that rare armor item drop animations will be displayed from.
+ConfigContents,1,Config_Reb_191_Select_0,Highest rarity only (★$(0))
+ConfigContents,1,Config_Reb_191_Select_1,Top 2 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_191_Select_2,Top 3 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_191_Select_3,Top 4 Rarity (★$(0) or higher)
+ConfigContents,1,Config_Reb_191_Select_99,Hide
 ConfigContents,0,Subject_000,アクション機能設定
 ConfigContents,0,Subject_001,HUD設定
 ConfigContents,0,Subject_002,メニュー設定
@@ -3192,6 +3206,20 @@ ConfigContents,0,Config_Reb_189_Name,DPSと併せてクリティカル率も表�
 ConfigContents,0,Config_Reb_189_Hint,“1秒間あたりのダメージ（DPS）の表示”を<br>“表示する”に設定している時に、<br>クリティカル率も表示するかを設定します。
 ConfigContents,0,Config_Reb_189_Select_0,表示しない
 ConfigContents,0,Config_Reb_189_Select_1,表示する
+ConfigContents,0,Config_Reb_190_Name,ドロップ演出表示のレアリティ設定：武器
+ConfigContents,0,Config_Reb_190_Hint,武器のレアアイテムドロップ演出を表示する<br>レアリティを設定します。
+ConfigContents,0,Config_Reb_190_Select_0,最高レアリティのみ（★$(0)）
+ConfigContents,0,Config_Reb_190_Select_1,上位2レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_190_Select_2,上位3レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_190_Select_3,上位4レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_190_Select_99,表示しない
+ConfigContents,0,Config_Reb_191_Name,ドロップ演出表示のレアリティ設定：防具
+ConfigContents,0,Config_Reb_191_Hint,防具のレアアイテムドロップ演出を表示する<br>レアリティを設定します。
+ConfigContents,0,Config_Reb_191_Select_0,最高レアリティのみ（★$(0)）
+ConfigContents,0,Config_Reb_191_Select_1,上位2レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_191_Select_2,上位3レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_191_Select_3,上位4レアリティ（★$(0)以上）
+ConfigContents,0,Config_Reb_191_Select_99,表示しない
 InitActionStyle,1,Title,Action Palette Settings
 InitActionStyle,1,Message,"There are two control schemes available for<br>action sequences. The 3-button setup offers<br>more immediate control, with each action assigned<br>to its own button. The 2-button setup lets you<br>easily string together combos using a single PA button.<br><yellow>If you prefer simpler control schemes,<br>the 2-button setup may be for you.<br>Some classes require the 3-button setup.<c><br><br><green>You can change this setting anytime by opening<br>""Options"" and choosing ""Restore Default Settings.""<c><br><br>Which setup would you prefer?"
 InitActionStyle,1,Button_2Button,2-button setup

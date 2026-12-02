@@ -2780,6 +2780,8 @@ PlayerStatus,1,StatusLabelSeasonPoint_42,Puntos de temporada Idola Crossover '26
 PlayerStatus,1,StatusLabelSeasonPoint_43,Puntos de temporada del Super Origin Festival '26
 PlayerStatus,1,StatusLabelSeasonPoint_44,Puntos de temporada del Shin Super Origin Festival '26
 PlayerStatus,1,StatusLabelSeasonPoint_45,Super Phantasy Festival '26 Seasonal Points
+PlayerStatus,1,StatusLabelSeasonPoint_47,Super Genesis Festival '26 (Pt.1) Seasonal Points
+PlayerStatus,1,StatusLabelSeasonPoint_48,Super Genesis Festival '26 (Pt.2) Seasonal Points
 PlayerStatus,1,StatusLabelSeasonPointValue,$(1) /$(0)
 PlayerStatus,1,StatusLabelN-Meseta,<pict reb_meseta> N-Meseta
 PlayerStatus,1,StatusLabelFun,DIVERTIDO
@@ -2872,6 +2874,8 @@ PlayerStatus,0,StatusLabelSeasonPoint_42,イドラコラボ'26シーズナルポ
 PlayerStatus,0,StatusLabelSeasonPoint_43,超・星譚祭'26シーズナルポイント
 PlayerStatus,0,StatusLabelSeasonPoint_44,真・超星譚祭'26シーズナルポイント
 PlayerStatus,0,StatusLabelSeasonPoint_45,超・夢幻祭'26シーズナルポイント
+PlayerStatus,0,StatusLabelSeasonPoint_47,超・創世祭'26（前半）シーズナルポイント
+PlayerStatus,0,StatusLabelSeasonPoint_48,超・創世祭'26（後半）シーズナルポイント
 PlayerStatus,0,StatusLabelSeasonPointValue,$(1) /$(0)
 PlayerStatus,0,StatusLabelN-Meseta,<pict reb_meseta>メセタ
 PlayerStatus,0,StatusLabelFun,FUN
@@ -16074,6 +16078,7 @@ SeasonEvent,1,Label_AfterClosing,Balance
 SeasonEvent,1,SeasonEvent_Reb_BuyMessage3,Está a punto de intercambiar artículos por $(1) $(0) <pict event_point>.<br>¿Está seguro de que desea continuar?
 SeasonEvent,1,SeasonEvent_BuyErrorMessage1,No tienes suficientes puntos.
 SeasonEvent,1,SeasonEvent_OutofStock,Sin existencias
+SeasonEvent,1,SeasonEvent_Reb_BuyMessage4,You are about to trade item(s) for $(2) $(1)<pict event_point>.<br>Are you sure you wish to proceed?<br><br><red>*This includes the following expired Scratch Ticket(s):<br>　$(0)<c>
 SeasonEvent,0,SeasonEventWebWindowTitle,イベント情報
 SeasonEvent,0,SeasonEventPointWindowTitle,個人ポイント
 SeasonEvent,0,SeasonEventShipPointWindowTitle,Ship別ポイント
@@ -16123,6 +16128,7 @@ SeasonEvent,0,Label_AfterClosing,決済後
 SeasonEvent,0,SeasonEvent_Reb_BuyMessage3,アイテムを$(1)<pict 4space>$(0)<pict event_point>と交換します。<br>よろしいですか？
 SeasonEvent,0,SeasonEvent_BuyErrorMessage1,ポイントが不足しています。
 SeasonEvent,0,SeasonEvent_OutofStock,在庫なし
+SeasonEvent,0,SeasonEvent_Reb_BuyMessage4,アイテムを$(0)<pict 4space>$(1)<pict event_point>と交換します。<br>よろしいですか？<br><br><red>※有効期限が過ぎたスクラッチ券があります。<br>　$(2)<c>
 Mack,1,MackInfo,Información sobre los puntos de temporada.
 Mack,1,MacknetInfo_WindowTitle,Información de puntos de temporada
 Mack,1,MacknetInfo_BigTitle1,Logros de juego
@@ -16221,6 +16227,7 @@ AreaName,1,AreaName1133700,Alterar Reino: Garganta de la Tundra
 AreaName,1,AreaName1133300,Alter Realm: Central Tundra
 AreaName,1,AreaName1133800,Alter Realm: West Tundra
 AreaName,1,AreaName1113300,Alter Realm: Llanuras del Noreste
+AreaName,1,AreaName1113200,Alter Realm: Southeast Plains
 AreaName,1,AreaName1130001,Campamento de Kvaris
 AreaName,1,AreaName1130002,Kvaris del Norte
 AreaName,1,AreaName1130003,Kvaris occidental
@@ -16424,6 +16431,8 @@ AreaName,1,AreaName040130,Capítulo 8: Persiguiendo recuerdos
 AreaName,1,AreaName041020,Capítulo 9: Informe de la misión Alter Realm
 AreaName,1,AreaName041190,Capítulo 9: Informe de anomalías
 AreaName,1,AreaName041210,Capítulo 9: El agujero de abducción
+AreaName,1,AreaName042030,Chapter 10: Lucia's Treatment
+AreaName,1,AreaName042050,Chapter 10: Lucia and Aina
 AreaName,0,AreaName0000001,トレイニア内部
 AreaName,0,AreaName0000002,？？？？
 AreaName,0,AreaName0000003,バトルディア内部
@@ -16480,6 +16489,7 @@ AreaName,0,AreaName1133700,オルタレルム：凍土峡江部
 AreaName,0,AreaName1133300,オルタレルム：凍土中央部
 AreaName,0,AreaName1133800,オルタレルム：凍土西部
 AreaName,0,AreaName1113300,オルタレルム：平原北東部
+AreaName,0,AreaName1113200,オルタレルム：平原南西部
 AreaName,0,AreaName1130001,クヴァリスキャンプ
 AreaName,0,AreaName1130002,北クヴァリス
 AreaName,0,AreaName1130003,西クヴァリス
@@ -16685,6 +16695,8 @@ AreaName,0,AreaName040130,8章：記憶を追って
 AreaName,0,AreaName041020,9章：オルタレルムの任務の報告
 AreaName,0,AreaName041190,9章：異変の報せ
 AreaName,0,AreaName041210,9章：アブダクションホール
+AreaName,0,AreaName042030,10章：ルーシアの処遇
+AreaName,0,AreaName042050,10章：ルーシアとアイナ
 BlockMenu,1,ReleaseGuild,Se ha desbloqueado la posibilidad de crear gremios.
 BlockMenu,1,ReleaseMessege,Se ha desbloqueado el «Cocoon» (0) y el «Cocoon» (1).
 BlockMenu,1,ReleaseMySpace,Completa tareas de Arche para desbloquear.
@@ -16913,6 +16925,7 @@ FieldName,1,11212,Región 2-11212 Texto ficticio
 FieldName,1,11213,Región 2-11213 Texto ficticio
 FieldName,1,11233,Alter Realm: Área del Desierto Central
 FieldName,1,11231,Alter Realm: Área del Desierto Oeste
+FieldName,1,11274,Drill: A Black Swarm Glints in a Sea of Sand
 FieldName,1,11300,Campamento de Kvaris
 FieldName,1,11301,Kvaris del Norte
 FieldName,1,11302,Kvaris occidental
@@ -16974,6 +16987,7 @@ FieldName,0,11212,リージョン2-11212ダミーテキスト
 FieldName,0,11213,リージョン2-11213ダミーテキスト
 FieldName,0,11233,オルタレルム：砂漠エリア中央部
 FieldName,0,11231,オルタレルム：砂漠エリア西部
+FieldName,0,11274,想定演習：砂海に煌めく黒き群れ
 FieldName,0,11300,クヴァリスキャンプ
 FieldName,0,11301,北クヴァリス
 FieldName,0,11302,西クヴァリス
@@ -17576,6 +17590,8 @@ WeatherName,1,BeachWars_Fine,Soleado
 WeatherName,1,BeachWars_Collapse,Despejado
 WeatherName,1,White_Default_A,Por defecto
 WeatherName,1,White_Default_A2,excitación de factores
+WeatherName,1,City_Colorful_Night,Iridescent Night
+WeatherName,1,City_Stars_Gift,Star Chimes
 WeatherName,0,Weather_Fine,晴れ
 WeatherName,0,Weather_Cloudy,曇り
 WeatherName,0,Weather_Rain,雨
@@ -17612,6 +17628,8 @@ WeatherName,0,BeachWars_Fine,晴れ
 WeatherName,0,BeachWars_Collapse,壊晴
 WeatherName,0,White_Default_A,通常
 WeatherName,0,White_Default_A2,因子励起
+WeatherName,0,City_Colorful_Night,彩夜
+WeatherName,0,City_Stars_Gift,星鈴
 Worldmap,1,Personal_Guide_Set,$(1) placed. (You can place $(0) more in this region)
 Worldmap,1,Personal_Guide_Set_2,$(0) placed. (You cannot place any more in this region)
 Worldmap,1,Personal_Guide_Release,$(1) eliminado. (Puedes colocar $(0) más en esta región)
@@ -18211,11 +18229,21 @@ AutoSaleOption,1,Setting_Rarity12,★12
 AutoSaleOption,1,Setting_Rarity13,★13
 AutoSaleOption,1,Setting_Rarity14,★14
 AutoSaleOption,1,Setting_Rarity15,★15
+AutoSaleOption,1,Setting_Rarity16,16★
+AutoSaleOption,1,Setting_Rarity17,17★
+AutoSaleOption,1,Setting_Rarity18,18★
+AutoSaleOption,1,Setting_Rarity19,19★
+AutoSaleOption,1,Setting_Rarity20,20★
 AutoSaleOption,1,Setting_Legendary1,LG1
 AutoSaleOption,1,Setting_Legendary2,LG2
 AutoSaleOption,1,Setting_Legendary3,LG3
 AutoSaleOption,1,Setting_Legendary4,LG4
 AutoSaleOption,1,Setting_Legendary5,LG5
+AutoSaleOption,1,Setting_Legendary6,LG6
+AutoSaleOption,1,Setting_Legendary7,LG7
+AutoSaleOption,1,Setting_Legendary8,LG8
+AutoSaleOption,1,Setting_Legendary9,LG9
+AutoSaleOption,1,Setting_Legendary10,LG10
 AutoSaleOption,1,Button_Change,Cambiar
 AutoSaleOption,1,Button_Cancel,Cancelar
 AutoSaleOption,1,Button_Discard,Salir sin guardar
@@ -18229,6 +18257,18 @@ AutoSaleOption,1,DirectUse_Premium,CONFIRMAR USO DEL ARTÍCULO
 AutoSaleOption,1,Explanation_ItemUse,"<pict Arcscash><c 5fdf00>Usando un artículo comprado previamente<c> Su derecho a utilizar la función seleccionada ha<br>caducado.<br><br>¿Usar un <yellow>Conjunto Premium<c> de su inventario para permitir el uso de artículos de venta<br>automática?<br><br><yellow>Nota: Si tienes varios en tu poder, se usará el que sume más tiempo.<c> <yellow>Nota: Si deseas<br>confirmar qué artículo se utilizará, selecciónalo de tu inventario.<c>"
 AutoSaleOption,1,Title_AutoSale,Artículos de venta automática
 AutoSaleOption,1,Standard_Result_Error,El procesamiento falló.
+AutoSaleOption,1,Setting_Rarity_All,Dummy
+AutoSaleOption,1,Setting_Rarity_1StepBelow,Dummy
+AutoSaleOption,1,Setting_Rarity_2StepBelow,Dummy
+AutoSaleOption,1,Setting_Rarity_StepBelow,Dummy
+AutoSaleOption,1,Setting_Legendary_All,Dummy
+AutoSaleOption,1,Setting_Legendary_1StepBelow,Dummy
+AutoSaleOption,1,Setting_Legendary_2StepBelow,Dummy
+AutoSaleOption,1,Setting_Legendary_StepBelow,Dummy
+AutoSaleOption,1,Index_AutoSaleAmulet,Sell Amulet
+AutoSaleOption,1,Index_AutoSaleLegendary,Sell Legendary
+AutoSaleOption,1,Index_ExcludedItems2,Dummy
+AutoSaleOption,1,Index_ExcludedItems2_Item,Dummy
 AutoSaleOption,0,Index_AutoSale,自動売却設定
 AutoSaleOption,0,Index_Weapon,武器
 AutoSaleOption,0,Index_Armor,防具
@@ -18257,11 +18297,21 @@ AutoSaleOption,0,Setting_Rarity12,★12
 AutoSaleOption,0,Setting_Rarity13,★13
 AutoSaleOption,0,Setting_Rarity14,★14
 AutoSaleOption,0,Setting_Rarity15,★15
+AutoSaleOption,0,Setting_Rarity16,★16
+AutoSaleOption,0,Setting_Rarity17,★17
+AutoSaleOption,0,Setting_Rarity18,★18
+AutoSaleOption,0,Setting_Rarity19,★19
+AutoSaleOption,0,Setting_Rarity20,★20
 AutoSaleOption,0,Setting_Legendary1,LG1
 AutoSaleOption,0,Setting_Legendary2,LG2
 AutoSaleOption,0,Setting_Legendary3,LG3
 AutoSaleOption,0,Setting_Legendary4,LG4
 AutoSaleOption,0,Setting_Legendary5,LG5
+AutoSaleOption,0,Setting_Legendary6,LG6
+AutoSaleOption,0,Setting_Legendary7,LG7
+AutoSaleOption,0,Setting_Legendary8,LG8
+AutoSaleOption,0,Setting_Legendary9,LG9
+AutoSaleOption,0,Setting_Legendary10,LG10
 AutoSaleOption,0,Button_Change,変更する
 AutoSaleOption,0,Button_Cancel,キャンセル
 AutoSaleOption,0,Button_Discard,変更せず終了
@@ -18275,6 +18325,18 @@ AutoSaleOption,0,DirectUse_Premium,アイテム使用確認
 AutoSaleOption,0,Explanation_ItemUse,<pict Arcscash><c 5fdf00>購入済みアイテムの使用<c><br>選択した機能の利用期限が切れています。<br><br>アイテムパック内にお持ちの<br><yellow>“プレミアムセット”<c>を使用して<br>“ドロップアイテムの自動売却設定”を<br>利用可能にしますか？<br><br><yellow>※複数種類所持している場合、<br>　追加期限が長いものを優先して使用します。<c><br><yellow>※使用するアイテムを確認したい場合は<br>　アイテムパックから選んでください。<c>
 AutoSaleOption,0,Title_AutoSale,ドロップアイテムの自動売却設定
 AutoSaleOption,0,Standard_Result_Error,処理が失敗しました。
+AutoSaleOption,0,Setting_Rarity_All,すべての☆レアリティ
+AutoSaleOption,0,Setting_Rarity_1StepBelow,最高☆レアリティの1下から
+AutoSaleOption,0,Setting_Rarity_2StepBelow,最高☆レアリティの2下から
+AutoSaleOption,0,Setting_Rarity_StepBelow,Star:$(0) 以下
+AutoSaleOption,0,Setting_Legendary_All,すべてのレジェンダリー
+AutoSaleOption,0,Setting_Legendary_1StepBelow,最高レジェンダリーの1下から
+AutoSaleOption,0,Setting_Legendary_2StepBelow,最高レジェンダリーの2下から
+AutoSaleOption,0,Setting_Legendary_StepBelow,Legendary:$(0) 以下
+AutoSaleOption,0,Index_AutoSaleAmulet,売却するアミュレット
+AutoSaleOption,0,Index_AutoSaleLegendary,売却するレジェンダリー
+AutoSaleOption,0,Index_ExcludedItems2,レアリティ指定に関わらず自動売却しないアイテム
+AutoSaleOption,0,Index_ExcludedItems2_Item,クローディムシリーズ
 Vitalgauge,1,Vitalgauge_PsnMode_PsnUser,<pict psn_icon> $(0)
 Vitalgauge,1,Vitalgauge_Toast_PsnOn,"The Vitals display has been changed to ""PSN"" Online ID."
 Vitalgauge,1,Vitalgauge_Toast_PsnOff,La visualización de Vitales se ha cambiado al nombre del personaje.
@@ -18802,6 +18864,7 @@ MySpace,1,MainMenu_MySpace_WindowNameSearchShipSelect,Barco
 MySpace,1,MainMenu_MySpace_WindowNameFriendList,Lista de amigos
 MySpace,1,MainMenu_MySpace_WindowNameBluePrintTrend,Diseños destacados
 MySpace,1,MainMenu_MySpace_Search,Buscar
+MySpace,1,MainMenu_MySpace_Search2,Search (available in $(0) seconds)
 MySpace,1,MainMenu_MySpace_Search_TabCSpace,Espacios C
 MySpace,1,MainMenu_MySpace_Search_TabTeamSpace,Espacios A
 MySpace,1,MainMenu_MySpace_Move,Mensaje
@@ -19046,6 +19109,7 @@ MySpace,0,MainMenu_MySpace_WindowNameSearchShipSelect,シップ選択
 MySpace,0,MainMenu_MySpace_WindowNameFriendList,フレンドリスト
 MySpace,0,MainMenu_MySpace_WindowNameBluePrintTrend,注目の設計図
 MySpace,0,MainMenu_MySpace_Search,検索
+MySpace,0,MainMenu_MySpace_Search2,検索（再使用まであと$(0)秒）
 MySpace,0,MainMenu_MySpace_Search_TabCSpace,Ｃスペース
 MySpace,0,MainMenu_MySpace_Search_TabTeamSpace,Ｔスペース
 MySpace,0,MainMenu_MySpace_Move,メッセージ
@@ -19177,6 +19241,9 @@ VitalDesign,1,VitalDesignSetting_Title,Configuración de diseño del indicador v
 VitalDesign,1,VitalDesignSetting_Item1,Pantalla de calibre HP/PP
 VitalDesign,1,VitalDesignSetting_GaugeOn,Espectáculo
 VitalDesign,1,VitalDesignSetting_GaugeOff,Esconder
+VitalDesign,1,VitalDesignSetting_AutoChange_Title,Auto change on login
+VitalDesign,1,VitalDesignSetting_AutoChangeOff,No Change
+VitalDesign,1,VitalDesignSetting_AutoChangeRandom,Random from Favorites
 VitalDesign,0,MainMenu_VitalDesign,バイタルゲージデザイン
 VitalDesign,0,VitalDesign_Delete,デフォルトデザインに戻す
 VitalDesign,0,VitalDesignCategoryTab_99,0.お気に入り
@@ -19190,6 +19257,9 @@ VitalDesign,0,VitalDesignSetting_Title,バイタルゲージ設定
 VitalDesign,0,VitalDesignSetting_Item1,HP/PPゲージの表示
 VitalDesign,0,VitalDesignSetting_GaugeOn,表示する
 VitalDesign,0,VitalDesignSetting_GaugeOff,表示しない
+VitalDesign,0,VitalDesignSetting_AutoChange_Title,ログイン時に自動で変更
+VitalDesign,0,VitalDesignSetting_AutoChangeOff,変更しない
+VitalDesign,0,VitalDesignSetting_AutoChangeRandom,お気に入りからランダム
 ActionCustomizeMenu,1,ActionCustomize,Tech Arts Customization
 ActionCustomizeMenu,1,ActionCustomizeTitle,Tech Arts Customization
 ActionCustomizeMenu,1,Explanation1,Implemente y configure sus personalizaciones de Tech Arts.
