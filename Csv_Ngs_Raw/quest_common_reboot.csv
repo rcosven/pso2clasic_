@@ -110,6 +110,7 @@ QuestCommon,1,ScriptSequencer_Wait,Waiting for other Players.
 QuestCommon,1,BeginnerBlockWrongRegion,You cannot start quests in other regions from the Beginner Block.
 QuestCommon,1,SkipCountDown,The quest will immediately start once all members have joined.
 QuestCommon,1,QuestPointMagnifiUpFromTime,/delay2 Earned Point Multiplier increases $(0)% with elapsed exploration<br>time! (current multiplier: $(1)%)
+QuestCommon,1,QuestPointBoost_nameless,/delay2 Earned Point Multiplier increases $(0)%!<br>(current multiplier: $(1)%)
 QuestCommon,1,PartyClearRanking,Your Party's Rank: $(0)
 QuestCommon,1,3452_25,"Achieved 30,000 Points! (Current Progress: 25%)"
 QuestCommon,1,3452_50,"Achieved 60,000 Points! (Current Progress: 50%)"
@@ -143,6 +144,7 @@ QuestCommon,0,ScriptSequencer_Wait,他のプレイヤーを待っています。
 QuestCommon,0,BeginnerBlockWrongRegion,ビギナーブロックでは別リージョンのクエストは開始できません。
 QuestCommon,0,SkipCountDown,参加メンバーが集合したことにより、クエストを即時開始します。
 QuestCommon,0,QuestPointMagnifiUpFromTime,/delay2 探索時間経過により<br>取得ポイント倍率が$(0)％アップ！（現在の倍率：$(1)％）
+QuestCommon,0,QuestPointBoost_nameless,/delay2 <br>取得ポイント倍率が$(0)％アップ！（現在の倍率：$(1)％）
 QuestCommon,0,PartyClearRanking,あなたのパーティーの順位：$(0)位
 QuestCommon,0,3452_25,30000ポイント到達！（現在の進捗率：25%）
 QuestCommon,0,3452_50,60000ポイント到達！（現在の進捗率：50%）
@@ -1966,3 +1968,14 @@ GroomBuff,0,Groom_Persistent_VulnerabilityDebuff,被ダメージ上昇
 GroomBuff,0,Groom_Persistent_BadCondDebuff,状態異常耐性低下
 NeonCityText,1,NeonCity_RewardZone_timer,Leaving the room in $(0) second(s)
 NeonCityText,0,NeonCity_RewardZone_timer,あと$(0)秒でルームから退出します
+GloopCommon,1,Gloop_Progress,Current Progress: Phase $(0) Area $(1)
+GloopCommon,1,Gloop_NewRecord_Toast,New highest clear record!
+GloopCommon,1,Gloop_AreaEnemyBuff1,Enemy $(0) Up
+GloopCommon,1,Gloop_AreaEnemyBuff2,Enemy $(0) / $(1) Up
+GloopCommon,1,Gloop_ClearTimePointInfo,Sector Clear Time Bonus: $(0) points earned!
+GloopCommon,0,Gloop_Progress,到達階層：第$(0)フェーズ 第$(1)エリア
+GloopCommon,0,Gloop_NewRecord_Toast,最高踏破記録を更新しました！
+GloopCommon,0,GloopEnemyConditions,このエリアでは{args}しています！
+GloopCommon,0,Gloop_AreaEnemyBuff1,エネミーの$(0)上昇
+GloopCommon,0,Gloop_AreaEnemyBuff2,エネミーの$(0) / $(1)上昇
+GloopCommon,0,Gloop_ClearTimePointInfo,セクタークリア時間ボーナス $(0) ポイントを獲得！

@@ -1,12 +1,4 @@
 ﻿section,group,id,text
-common,0,TrialName_1Enemy,$(0)討伐
-common,0,TrialBeginMsg_1Enemy,出現した$(0)を倒せ！
-common,0,TrialAbstract_1Enemy,$(0)を倒す
-common,0,TrialAbstract_1Enemy_SM_PSE,$(0)を倒す<br><yellow>※サイドミッション達成で<br>　次のPSEバースト時バーストチェンジ発生<c>
-common,0,TrialName_Multi,エネミー討伐
-common,0,TrialBeginMsg_Multi,出現したエネミーを倒せ！
-common,0,TrialAbstract_Multi,エネミーを倒す
-common,0,TrialAbstract_Multi_SM_PSE,エネミーを倒す<br><yellow>※サイドミッション達成で<br>　次のPSEバースト時バーストチェンジ発生<c>
 common,1,TrialName_1Enemy,$(0) Supresión
 common,1,TrialBeginMsg_1Enemy,¡Derrota a los $(0)!
 common,1,TrialAbstract_1Enemy,Derrota al $(0).
@@ -15,15 +7,31 @@ common,1,TrialName_Multi,Supresión enemiga
 common,1,TrialBeginMsg_Multi,¡Derrota a los enemigos!
 common,1,TrialAbstract_Multi,Derrota a los enemigos.
 common,1,TrialAbstract_Multi_SM_PSE,Derrota a los enemigos.<br><yellow> *Completa una misión secundaria para activar una ráfaga<br>Cambia durante la próxima ráfaga de PSE.
-type102,0,NpcComOnBegin,……強力なエネミーが、あらたに出現！<br>至急、討伐をお願いします。
-type102,0,NpcComOnSuccess,エネミーの殲滅を確認しました！<br>即応、ありがとうございます。
-type102,0,NpcComOnFailure,エネミーが撤退しました。<br>……ひとまず、脅威は去りましたね。
+common,1,TrialName_1Enemy_GoldRuiPSE,PSE High Luminous Excitation
+common,1,TrialAbstract_1Enemy_GoldRuiPSE,Defeat as many Ruinus as possible <br>within the time limit
+common,1,TrialName_Multi_PSE,PSE Sudden Overburst
+common,1,TrialAbstract_Multi_PSE,Defeat as many enemies as possible<br>within the time limit
+common,0,TrialName_1Enemy,$(0)討伐
+common,0,TrialBeginMsg_1Enemy,出現した$(0)を倒せ！
+common,0,TrialAbstract_1Enemy,$(0)を倒す
+common,0,TrialAbstract_1Enemy_SM_PSE,$(0)を倒す<br><yellow>※サイドミッション達成で<br>　次のPSEバースト時バーストチェンジ発生<c>
+common,0,TrialName_Multi,エネミー討伐
+common,0,TrialBeginMsg_Multi,出現したエネミーを倒せ！
+common,0,TrialAbstract_Multi,エネミーを倒す
+common,0,TrialAbstract_Multi_SM_PSE,エネミーを倒す<br><yellow>※サイドミッション達成で<br>　次のPSEバースト時バーストチェンジ発生<c>
+common,0,TrialName_1Enemy_GoldRuiPSE,PSE高輝励起
+common,0,TrialAbstract_1Enemy_GoldRuiPSE,制限時間内に多くのルーイナスを倒す
+common,0,TrialName_Multi_PSE,PSE突発過励起
+common,0,TrialAbstract_Multi_PSE,制限時間内に多くのエネミーを倒す
 type102,1,NpcComOnBegin,¡Nuevos enemigos poderosos detectados!<br>Por favor elimínelos de inmediato.
 type102,1,NpcComOnSuccess,¡Confirmada la erradicación del enemigo!<br>Se agradece su servicio.
 type102,1,NpcComOnFailure,El enemigo se retira.<br>La amenaza ha pasado... por ahora.
-type105,0,NpcComOnBegin,ルイノ・アンガの出現を確認！<br>注意して討伐にあたってください。
-type105,0,NpcComOnSuccess,ルイノ・アンガの討伐を確認！<br>引き続き探索を続けてください。
-type105,0,NpcComOnFailure,ルイノ・アンガの撤退を確認！<br>引き続き探索を続けてください。
+type102,0,NpcComOnBegin,……強力なエネミーが、あらたに出現！<br>至急、討伐をお願いします。
+type102,0,NpcComOnSuccess,エネミーの殲滅を確認しました！<br>即応、ありがとうございます。
+type102,0,NpcComOnFailure,エネミーが撤退しました。<br>……ひとまず、脅威は去りましたね。
 type105,1,NpcComOnBegin,¡Ruina Anga detectada! Proceder con<br>precaución y eliminarlo.
 type105,1,NpcComOnSuccess,¡Ruina Anga eliminada! Por<br>favor continúa explorando.
 type105,1,NpcComOnFailure,¡Ruine Anga se ha retirado!<br>Por favor continúa explorando.
+type105,0,NpcComOnBegin,ルイノ・アンガの出現を確認！<br>注意して討伐にあたってください。
+type105,0,NpcComOnSuccess,ルイノ・アンガの討伐を確認！<br>引き続き探索を続けてください。
+type105,0,NpcComOnFailure,ルイノ・アンガの撤退を確認！<br>引き続き探索を続けてください。

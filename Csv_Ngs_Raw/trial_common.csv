@@ -23,13 +23,17 @@ common,1,ProgNumSubCondition,Side Mission
 common,1,ProgSideTrialTitle,Extra Mission
 common,1,ProgSideTrialAbstract,$(0)
 common,1,ProgSub_DontDie,Clear without being incapacitated
-common,1,ProgSub_NumPlayerDied,Clear with less than $(0) incapacitations
+common,1,ProgSub_NumPlayerDied,Clear with $(0) incapacitations or less
 common,1,ProgSub_NumPlayerDamage,Take damage less than $(0) times
 common,1,ProgSub_NoPlayerDamage,Clear without taking damage
 common,1,ProgSub_NumEnemyRegionBreak,Destroy $(0) or more parts
 common,1,ProgSub_TimeLimitSecond,Clear with $(0) secs or more remaining
 common,1,ProgSub_HpPercent___Defence,Truck SP $(0) or more remaining
 common,1,ProgSub_NumCreate___Generator,Allow less than $(0) enemy teleports
+common,1,ProgSub_NumCreate___ElapsedTimeLimitSecond,Clear within $(0) sec
+common,1,ProgSub_NumCreate___NumSuccessfullyDodgeXCounts,Clear with more than $(0) dodges
+common,1,ProgSub_NumCreate___NumCollectXCoins,Obtain $(0) Point Cubes
+common,1,ProgSub_NumCreate___NumEnemiesLessThanX,Clear defeating less than $(0) enemies
 common,1,Prog_BossWeakCon_TrialPoint,<yellow>Defeat enemies<c> to activate Trials
 common,1,Prog_BossWeakCon_PlayTrial,<yellow>Defeat enemies<c> to activate Trials
 common,1,Prog_BossWeakCon_Next,Until Trial activation
@@ -161,6 +165,10 @@ common,0,ProgSub_NumEnemyRegionBreak,部位破壊回数$(0)回以上でクリア
 common,0,ProgSub_TimeLimitSecond,トライアル残り時間$(0)秒以上でクリア
 common,0,ProgSub_HpPercent___Defence,輸送トラック耐久値$(0)％以上でクリア
 common,0,ProgSub_NumCreate___Generator,エネミー転送$(0)体未満でクリア
+common,0,ProgSub_NumCreate___ElapsedTimeLimitSecond,$(0)秒以内にクリア
+common,0,ProgSub_NumCreate___NumSuccessfullyDodgeXCounts,回避$(0)回以上でクリア
+common,0,ProgSub_NumCreate___NumCollectXCoins,ポイントキューブ$(0)個獲得
+common,0,ProgSub_NumCreate___NumEnemiesLessThanX,エネミー討伐数$(0)体未満でクリア
 common,0,Prog_BossWeakCon_TrialPoint,<yellow>任意のエネミー<c>を撃破しトライアルを発生させる
 common,0,Prog_BossWeakCon_PlayTrial,<yellow>任意のエネミー<c>を撃破しトライアルを発生させる
 common,0,Prog_BossWeakCon_Next,トライアル発生まで

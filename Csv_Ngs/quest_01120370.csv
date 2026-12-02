@@ -1,1 +1,13 @@
 ﻿section,group,id,text
+AreaName,1,Area0S,Elder Reborn of Unfathomable Abyss
+AreaName,1,Area0L,Elder Reborn of Unfathomable Abyss
+AreaName,0,Area0S,深遠に甦りし巨なる躯
+AreaName,0,Area0L,深遠に甦りし巨なる躯
+Basic,1,Title,Elder Reborn of Unfathomable Abyss
+Basic,1,Explanation,"We've detected a supermassive signal in the South Retem area. We believe it's a new type of Ruinus with unknown capabilities. ARKS defenders, head out to destroy the unknown menace.<br><br>Times clearable: $(0) <yellow>(including simultaneously active Urgent Quests) *Assist NPCs cannot participate.<c>"
+Basic,0,Title,深遠に甦りし巨なる躯
+Basic,0,Explanation,南リテム周辺に、超巨大な反応を確認。<br>新種のルーイナスと推測されるが、どのようなことが起きるか、予測ができない。<br>アークス各員は、総力をもって、迫りくる未知なる脅威を殲滅せよ。<br>――――――――――――――――――――――――――――――――――――――――<br>クリア可能回数：$(0)回<yellow>（※同時発生中の緊急クエストを含む）※アシストNPC参加不可<c>
+QuestTarget,1,SimpleExplanation,Defeat Ruine Elder
+QuestTarget,0,SimpleExplanation,ルイノ・エルダーを倒す
+SuccessCondition,1,s0,Defeat the target enemy
+SuccessCondition,0,s0,対象エネミーの撃破
